@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-horizon-dark: #050505;
+  --color-horizon-gold: #c5a059;
+  --color-horizon-silver: #a1a1aa;
+  --color-horizon-accent: #d4af37;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-horizon-dark text-gray-200 font-sans antialiased;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #c5a059 0%, #f3e5ab 50%, #c5a059 100%);
+}
+
+.glass-card {
+  @apply bg-white/[0.02] border border-white/[0.08] rounded-2xl backdrop-blur-xl;
+}
+
+.text-display {
+  font-family: var(--font-display);
+}
+
+.pill-nav {
+  @apply px-4 py-1.5 rounded-full border border-white/10 text-xs font-medium hover:bg-white/5 transition-all;
+}
+
+.section-divider {
+  @apply h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent;
+}
